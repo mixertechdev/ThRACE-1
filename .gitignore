@@ -5,3 +5,7 @@
 ~*.lck
 _autosave-*
 fp-info-cache
+Debug/
+Release/
+.settings/
+*.launch

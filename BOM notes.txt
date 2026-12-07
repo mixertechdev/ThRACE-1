@@ -1,0 +1,6 @@
+supercap: FCR0H104ZFTBR24
+25 MHz crystal: ABM8-25.000MHZ-10-D1G-T
+P-FET: DMP3099L-13
+CDSOT23-SM712: ESDONCAN1LT1G
+
+MPM3610 restock dates: mouser, oct 12. digikey, dec 2.
